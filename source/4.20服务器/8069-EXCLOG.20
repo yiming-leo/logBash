@@ -1,0 +1,433 @@
+2026/04/20 00:57:48 ISToolReady          WEG059 PROBE is Expired Time[4/15/2026 11:34:55 AM]
+PROBE is Expired Time[4/15/2026 3:34:55 PM]
+
+2026/04/20 01:47:01 checkToolingType     WEG078|PROBESystem.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.Service.MachineHSMS.checkToolingType(String MachineID, ToolEntity Tool, String& errormsg) in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.Service\MachineHSMS_Tooling.cs:line 2723
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:07 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 01:47:10 ElogDataCheckWEG078  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 03:50:58 ElogDataCheckWEG072  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 07:51:53 CDBOracle            Error GetDataTable: SELECT MachineID,sum( CAST( [LotSize] as int)) FROM LotTrack where LotMode in('LotChange','DeviceChange') and Lot_End_time  between '4/19/2026 8:30:00 PM' and '4/20/2026 8:30:00 AM' group by MachineID Transaction (Process ID 273) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.System.Data.SqlClient.SqlConnection
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 ElogDataCheckWEG084  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 11:20:23 checkToolingType     WEG084|PROBESystem.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.Service.MachineHSMS.checkToolingType(String MachineID, ToolEntity Tool, String& errormsg) in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.Service\MachineHSMS_Tooling.cs:line 2723
+2026/04/20 11:20:23 ToolingCheck         WEG084 Collection was modified; enumeration operation may not execute.System.Collections.ListDictionaryInternal   at System.ThrowHelper.ThrowInvalidOperationException(ExceptionResource resource)
+   at System.Collections.Generic.Dictionary`2.Enumerator.MoveNext()
+   at RMS.WCFServer.Server.ToolingCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_Tooling.cs:line 164
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 16:55:01 ElogDataCheckWEG087  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 18:15:11 ElogDataCheckWEG079  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:12:34 ElogDataCheckWEG020  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 19:15:31 ISToolReady          WEG020 PROBE is Expired Time[4/20/2026 7:14:43 PM]
+PROBE is Expired Time[4/20/2026 11:14:43 PM]
+
+2026/04/20 19:16:33 CDBOracle            Error GetDataTable: SELECT MachineID,sum( CAST( [LotSize] as int)) FROM LotTrack where LotMode in('LotChange','DeviceChange') and Lot_End_time  between '4/20/2026 8:30:00 AM' and '4/20/2026 8:30:00 PM' group by MachineID Transaction (Process ID 71) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.System.Data.SqlClient.SqlConnection
+2026/04/20 19:54:45 ISMaterialReady      WEG011 INK is Expired Time[4/20/2026 7:54:28 PM]
+
+2026/04/20 19:55:13 ISToolReady          WEG060 PROBE is Expired Time[4/10/2026 6:17:03 PM]
+PROBE is Expired Time[4/10/2026 10:17:03 PM]
+
+2026/04/20 21:24:03 ISToolReady          WEG091 PROBE is Expired Time[4/19/2026 4:45:45 PM]
+PROBE is Expired Time[4/19/2026 8:45:45 PM]
+
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202
+2026/04/20 23:28:43 ElogDataCheckWEG092  System.Collections.ListDictionaryInternalThere is no row at position 0.   at System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   at System.Data.DataRowCollection.get_Item(Int32 index)
+   at RMS.WCFServer.Server.ElogDataCheck() in E:\edition_control\simconix\EAP\SERVER\20260302_rao\RMS.Server\RMS.WCFServer\Server_Main\Server_ElogData.cs:line 202

@@ -1,0 +1,36 @@
+2026/04/20 07:36:55 PROMISAttributeClass.GetEquipment System.Collections.ListDictionaryInternal
+Server stack trace: 
+   在 System.ServiceModel.Channels.HttpChannelUtilities.ProcessGetResponseWebException(WebException webException, HttpWebRequest request, HttpAbortReason abortReason)
+   在 System.ServiceModel.Channels.HttpChannelFactory`1.HttpRequestChannel.HttpChannelRequest.WaitForReply(TimeSpan timeout)
+   在 System.ServiceModel.Channels.RequestChannel.Request(Message message, TimeSpan timeout)
+   在 System.ServiceModel.Dispatcher.RequestChannelBinder.Request(Message message, TimeSpan timeout)
+   在 System.ServiceModel.Channels.ServiceChannel.Call(String action, Boolean oneway, ProxyOperationRuntime operation, Object[] ins, Object[] outs, TimeSpan timeout)
+   在 System.ServiceModel.Channels.ServiceChannelProxy.InvokeService(IMethodCallMessage methodCall, ProxyOperationRuntime operation)
+   在 System.ServiceModel.Channels.ServiceChannelProxy.Invoke(IMessage message)
+
+Exception rethrown at [0]: 
+   在 System.Runtime.Remoting.Proxies.RealProxy.HandleReturnMessage(IMessage reqMsg, IMessage retMsg)
+   在 System.Runtime.Remoting.Proxies.RealProxy.PrivateInvoke(MessageData& msgData, Int32 type)
+   在 RMS_WCF.MachineHSMS.IMachineHSMS.GetMachine(List`1 MachineID)
+   在 RMS_WCF.WcfClient`1.UseService[TReturn](Expression`1 operation) 位置 E:\edition_control\simconix\EAP\CLIENT\20260327(1)_rao\RMS1.0\RMS_WCF\WcfClient.cs:行号 27
+   在 PROMISCommon.PROMISAttributeClass.GetEquipment(String EQ) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\PROMISCommon\PROMISAttributeClass.cs:行号 51
+2026/04/20 17:34:59 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8062:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 17:35:02 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8062:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 17:35:04 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8062:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 17:39:26 frmParameterOverLog_Load 索引超出了数组界限。   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4732
+2026/04/20 17:39:26 frmParameterOverLog_Load 索引超出了数组界限。   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4732
+2026/04/20 19:09:51 Wafer QTY BatchCount Error 0
+2026/04/20 21:33:27 PROMISGWFunctions.CheckToolState The server was unable to process the request due to an internal error.  For more information about the error, either turn on IncludeExceptionDetailInFaults (either from ServiceBehaviorAttribute or from the <serviceDebug> configuration behavior) on the server in order to send the exception information back to the client, or turn on tracing as per the Microsoft .NET Framework SDK documentation and inspect the server trace logs.
+Server stack trace: 
+   在 System.ServiceModel.Channels.ServiceChannel.ThrowIfFaultUnderstood(Message reply, MessageFault fault, String action, MessageVersion version, FaultConverter faultConverter)
+   在 System.ServiceModel.Channels.ServiceChannel.HandleReply(ProxyOperationRuntime operation, ProxyRpc& rpc)
+   在 System.ServiceModel.Channels.ServiceChannel.Call(String action, Boolean oneway, ProxyOperationRuntime operation, Object[] ins, Object[] outs, TimeSpan timeout)
+   在 System.ServiceModel.Channels.ServiceChannelProxy.InvokeService(IMethodCallMessage methodCall, ProxyOperationRuntime operation)
+   在 System.ServiceModel.Channels.ServiceChannelProxy.Invoke(IMessage message)
+
+Exception rethrown at [0]: 
+   在 System.Runtime.Remoting.Proxies.RealProxy.HandleReturnMessage(IMessage reqMsg, IMessage retMsg)
+   在 System.Runtime.Remoting.Proxies.RealProxy.PrivateInvoke(MessageData& msgData, Int32 type)
+   在 RMS_WCF.MES_LotServices.ILotServices.getToolState(String eqpid)
+   在 RMS_WCF.WcfClient`1.UseService[TReturn](Expression`1 operation) 位置 E:\edition_control\simconix\EAP\CLIENT\20260327(1)_rao\RMS1.0\RMS_WCF\WcfClient.cs:行号 27
+   在 PROMISCommon.PROMISGWFunctions.CheckToolState(String EQ) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\PROMISCommon\PROMISGWFunctions.cs:行号 241

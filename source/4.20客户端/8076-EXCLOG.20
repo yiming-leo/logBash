@@ -1,0 +1,174 @@
+2026/04/20 02:37:12 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 03:11:01 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 03:45:47 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 04:01:48 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 05:19:41 frmEQHeader.Load     System.Collections.ListDictionaryInternal   在 System.Windows.Forms.Control.MarshaledInvoke(Control caller, Delegate method, Object[] args, Boolean synchronous)
+   在 System.Windows.Forms.Control.BeginInvoke(Delegate method, Object[] args)
+   在 CCWin.SkinControl.SkinTabControl.vR9kMQ2VMPsGUYu5QPN4(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.OnSelecting(TabControlCancelEventArgs e)
+   在 System.Windows.Forms.TabControl.WmSelChange()
+   在 System.Windows.Forms.TabControl.set_SelectedIndex(Int32 value)
+   在 System.Windows.Forms.TabControl.ControlCollection.Remove(Control value)
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 193
+2026/04/20 05:19:41 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 05:22:18 frmEQHeader.Load     System.Collections.ListDictionaryInternal   在 System.Windows.Forms.Control.MarshaledInvoke(Control caller, Delegate method, Object[] args, Boolean synchronous)
+   在 System.Windows.Forms.Control.BeginInvoke(Delegate method, Object[] args)
+   在 CCWin.SkinControl.SkinTabControl.vR9kMQ2VMPsGUYu5QPN4(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.OnSelecting(TabControlCancelEventArgs e)
+   在 System.Windows.Forms.TabControl.WmSelChange()
+   在 System.Windows.Forms.TabControl.set_SelectedIndex(Int32 value)
+   在 System.Windows.Forms.TabControl.ControlCollection.Remove(Control value)
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 193
+2026/04/20 05:22:18 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 06:05:06 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 06:07:31 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 12:58:33 LoadInitControlsContent Solder
+2026/04/20 12:58:35 LoadInitControlsContent Leadframe(框架)
+2026/04/20 13:30:37                      V42Q002.8System.Collections.ListDictionaryInternal长度不能小于 0。
+参数名: length
+2026/04/20 13:30:37                      V42Q002.9System.Collections.ListDictionaryInternal长度不能小于 0。
+参数名: length
+2026/04/20 18:33:36 frmEQHeader.Load     System.Collections.ListDictionaryInternal   在 System.Windows.Forms.Control.MarshaledInvoke(Control caller, Delegate method, Object[] args, Boolean synchronous)
+   在 System.Windows.Forms.Control.BeginInvoke(Delegate method, Object[] args)
+   在 CCWin.SkinControl.SkinTabControl.vR9kMQ2VMPsGUYu5QPN4(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.OnSelecting(TabControlCancelEventArgs e)
+   在 System.Windows.Forms.TabControl.WmSelChange()
+   在 System.Windows.Forms.TabControl.set_SelectedIndex(Int32 value)
+   在 System.Windows.Forms.TabControl.ControlCollection.Remove(Control value)
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 193
+2026/04/20 18:33:36 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 

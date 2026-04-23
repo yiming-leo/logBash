@@ -1,0 +1,312 @@
+2026/04/20 00:17:25 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 00:53:26 TEST_WT32_100Check   U24K209.2
+2026/04/20 02:25:33 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 02:33:55 TEST_WT32_100Check   W02Y120.6
+2026/04/20 02:45:26 TEST_WT32_100Check   U44K079.3
+2026/04/20 04:10:01 Application_ThreadException unhandle exception
+ type：ArgumentException
+ message：参数无效。
+ position：   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format, BitmapData bitmapData)
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
+   在 CCWin.SkinControl.TransfromHelper.WnllE4GwrDrEaQDR0BI(Object , Rectangle , ImageLockMode , PixelFormat )
+   在 CCWin.SkinControl.TransfromHelper.CalcDifference(Bitmap bmp1, Bitmap bmp2)
+   在 CCWin.SkinControl.Controller.cgam7xELFvN8gLIowTW(Object , Object )
+   在 CCWin.SkinControl.Controller.EndUpdate()
+   在 CCWin.SkinControl.SkinAnimator.isqPJfuFUNUWTnJHXQy(Object )
+   在 CCWin.SkinControl.SkinAnimator.EndUpdate(Control control)
+   在 CCWin.SkinControl.SkinTabControl.tvDupK2Sb0MwNtFNPdct(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.va2BKHvu5b()
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbackHelper(Object obj)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallback(ThreadMethodEntry tme)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbacks()
+ ErrorString:System.ArgumentException: 参数无效。
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format, BitmapData bitmapData)
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
+   在 CCWin.SkinControl.TransfromHelper.WnllE4GwrDrEaQDR0BI(Object , Rectangle , ImageLockMode , PixelFormat )
+   在 CCWin.SkinControl.TransfromHelper.CalcDifference(Bitmap bmp1, Bitmap bmp2)
+   在 CCWin.SkinControl.Controller.cgam7xELFvN8gLIowTW(Object , Object )
+   在 CCWin.SkinControl.Controller.EndUpdate()
+   在 CCWin.SkinControl.SkinAnimator.isqPJfuFUNUWTnJHXQy(Object )
+   在 CCWin.SkinControl.SkinAnimator.EndUpdate(Control control)
+   在 CCWin.SkinControl.SkinTabControl.tvDupK2Sb0MwNtFNPdct(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.va2BKHvu5b()
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbackHelper(Object obj)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallback(ThreadMethodEntry tme)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbacks()
+ Sender : System.Threading.Thread
+ 
+2026/04/20 04:13:12 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 04:30:35 Application_ThreadException unhandle exception
+ type：ArgumentException
+ message：参数无效。
+ position：   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format, BitmapData bitmapData)
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
+   在 CCWin.SkinControl.TransfromHelper.WnllE4GwrDrEaQDR0BI(Object , Rectangle , ImageLockMode , PixelFormat )
+   在 CCWin.SkinControl.TransfromHelper.CalcDifference(Bitmap bmp1, Bitmap bmp2)
+   在 CCWin.SkinControl.Controller.cgam7xELFvN8gLIowTW(Object , Object )
+   在 CCWin.SkinControl.Controller.EndUpdate()
+   在 CCWin.SkinControl.SkinAnimator.isqPJfuFUNUWTnJHXQy(Object )
+   在 CCWin.SkinControl.SkinAnimator.EndUpdate(Control control)
+   在 CCWin.SkinControl.SkinTabControl.tvDupK2Sb0MwNtFNPdct(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.va2BKHvu5b()
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbackHelper(Object obj)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallback(ThreadMethodEntry tme)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbacks()
+ ErrorString:System.ArgumentException: 参数无效。
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format, BitmapData bitmapData)
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
+   在 CCWin.SkinControl.TransfromHelper.WnllE4GwrDrEaQDR0BI(Object , Rectangle , ImageLockMode , PixelFormat )
+   在 CCWin.SkinControl.TransfromHelper.CalcDifference(Bitmap bmp1, Bitmap bmp2)
+   在 CCWin.SkinControl.Controller.cgam7xELFvN8gLIowTW(Object , Object )
+   在 CCWin.SkinControl.Controller.EndUpdate()
+   在 CCWin.SkinControl.SkinAnimator.isqPJfuFUNUWTnJHXQy(Object )
+   在 CCWin.SkinControl.SkinAnimator.EndUpdate(Control control)
+   在 CCWin.SkinControl.SkinTabControl.tvDupK2Sb0MwNtFNPdct(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.va2BKHvu5b()
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbackHelper(Object obj)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallback(ThreadMethodEntry tme)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbacks()
+ Sender : System.Threading.Thread
+ 
+2026/04/20 05:30:52 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 05:47:10 TEST_WT32_100Check   U49Y060.2
+2026/04/20 05:55:14 frmMaterialControlFlowTJ.LotStart System.Collections.ListDictionaryInternal   在 PROMISCommon.PROMISGWFunctions.MaterialConsumeFun(String EQ) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\PROMISCommon\PROMISGWFunctions.cs:行号 518
+   在 RMS.LotTrack.frmMaterialControlFlow_TJ.Wizard_BeforeFinish() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\LotControl\frmMaterialControlFlow_TJ.cs:行号 751
+2026/04/20 05:55:16 TEST_WT32_100Check   V36D316.17
+2026/04/20 06:02:36 TEST_WT32_100Check   W03Y084.7
+2026/04/20 07:30:41 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 07:58:37 frmMaterialControlFlowTJ.LotStart System.Collections.ListDictionaryInternal   在 PROMISCommon.PROMISGWFunctions.MaterialConsumeFun(String EQ) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\PROMISCommon\PROMISGWFunctions.cs:行号 518
+   在 RMS.LotTrack.frmMaterialControlFlow_TJ.Wizard_BeforeFinish() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\LotControl\frmMaterialControlFlow_TJ.cs:行号 751
+2026/04/20 07:58:38 TEST_WT32_100Check   V36D316.18
+2026/04/20 07:59:46 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 08:02:28 TEST_WT32_100Check   W07Y081.9
+2026/04/20 08:11:04 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 08:42:04 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 08:49:53 TEST_WT32_100Check   V30D656.13
+2026/04/20 09:48:33 Application_ThreadException unhandle exception
+ type：ArgumentException
+ message：参数无效。
+ position：   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format, BitmapData bitmapData)
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
+   在 CCWin.SkinControl.TransfromHelper.WnllE4GwrDrEaQDR0BI(Object , Rectangle , ImageLockMode , PixelFormat )
+   在 CCWin.SkinControl.TransfromHelper.CalcDifference(Bitmap bmp1, Bitmap bmp2)
+   在 CCWin.SkinControl.Controller.cgam7xELFvN8gLIowTW(Object , Object )
+   在 CCWin.SkinControl.Controller.EndUpdate()
+   在 CCWin.SkinControl.SkinAnimator.isqPJfuFUNUWTnJHXQy(Object )
+   在 CCWin.SkinControl.SkinAnimator.EndUpdate(Control control)
+   在 CCWin.SkinControl.SkinTabControl.tvDupK2Sb0MwNtFNPdct(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.va2BKHvu5b()
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbackHelper(Object obj)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallback(ThreadMethodEntry tme)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbacks()
+ ErrorString:System.ArgumentException: 参数无效。
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format, BitmapData bitmapData)
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
+   在 CCWin.SkinControl.TransfromHelper.WnllE4GwrDrEaQDR0BI(Object , Rectangle , ImageLockMode , PixelFormat )
+   在 CCWin.SkinControl.TransfromHelper.CalcDifference(Bitmap bmp1, Bitmap bmp2)
+   在 CCWin.SkinControl.Controller.cgam7xELFvN8gLIowTW(Object , Object )
+   在 CCWin.SkinControl.Controller.EndUpdate()
+   在 CCWin.SkinControl.SkinAnimator.isqPJfuFUNUWTnJHXQy(Object )
+   在 CCWin.SkinControl.SkinAnimator.EndUpdate(Control control)
+   在 CCWin.SkinControl.SkinTabControl.tvDupK2Sb0MwNtFNPdct(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.va2BKHvu5b()
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbackHelper(Object obj)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallback(ThreadMethodEntry tme)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbacks()
+ Sender : System.Threading.Thread
+ 
+2026/04/20 11:06:39 Application_ThreadException unhandle exception
+ type：ArgumentException
+ message：参数无效。
+ position：   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format, BitmapData bitmapData)
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
+   在 CCWin.SkinControl.TransfromHelper.WnllE4GwrDrEaQDR0BI(Object , Rectangle , ImageLockMode , PixelFormat )
+   在 CCWin.SkinControl.TransfromHelper.CalcDifference(Bitmap bmp1, Bitmap bmp2)
+   在 CCWin.SkinControl.Controller.cgam7xELFvN8gLIowTW(Object , Object )
+   在 CCWin.SkinControl.Controller.EndUpdate()
+   在 CCWin.SkinControl.SkinAnimator.isqPJfuFUNUWTnJHXQy(Object )
+   在 CCWin.SkinControl.SkinAnimator.EndUpdate(Control control)
+   在 CCWin.SkinControl.SkinTabControl.tvDupK2Sb0MwNtFNPdct(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.va2BKHvu5b()
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbackHelper(Object obj)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallback(ThreadMethodEntry tme)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbacks()
+ ErrorString:System.ArgumentException: 参数无效。
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format, BitmapData bitmapData)
+   在 System.Drawing.Bitmap.LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
+   在 CCWin.SkinControl.TransfromHelper.WnllE4GwrDrEaQDR0BI(Object , Rectangle , ImageLockMode , PixelFormat )
+   在 CCWin.SkinControl.TransfromHelper.CalcDifference(Bitmap bmp1, Bitmap bmp2)
+   在 CCWin.SkinControl.Controller.cgam7xELFvN8gLIowTW(Object , Object )
+   在 CCWin.SkinControl.Controller.EndUpdate()
+   在 CCWin.SkinControl.SkinAnimator.isqPJfuFUNUWTnJHXQy(Object )
+   在 CCWin.SkinControl.SkinAnimator.EndUpdate(Control control)
+   在 CCWin.SkinControl.SkinTabControl.tvDupK2Sb0MwNtFNPdct(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.va2BKHvu5b()
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbackHelper(Object obj)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallback(ThreadMethodEntry tme)
+   在 System.Windows.Forms.Control.InvokeMarshaledCallbacks()
+ Sender : System.Threading.Thread
+ 
+2026/04/20 11:50:19 TEST_WT32_100Check   W03Y083.6
+2026/04/20 12:03:51 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 13:07:46 TEST_WT32_100Check   U46K135.3
+2026/04/20 13:45:04 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnMouseDownHelper(IItemContainer itemContainer, MouseEventArgs e)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnMouseDown(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseDown(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnMouseDownHelper(IItemContainer itemContainer, MouseEventArgs e)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnMouseDown(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseDown(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 14:54:35 TEST_WT32_100Check   V53Y178.1
+2026/04/20 15:14:13 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 15:38:14 frmMaterialControlFlowTJ.LotStart System.Collections.ListDictionaryInternal   在 PROMISCommon.PROMISGWFunctions.MaterialConsumeFun(String EQ) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\PROMISCommon\PROMISGWFunctions.cs:行号 518
+   在 RMS.LotTrack.frmMaterialControlFlow_TJ.Wizard_BeforeFinish() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\LotControl\frmMaterialControlFlow_TJ.cs:行号 751
+2026/04/20 15:38:16 TEST_WT32_100Check   V36D316.18
+2026/04/20 15:39:02 BG_GetMachineList_DoWork 接收对 http://wssm8063:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 17:00:59 BG_GetMachineList_DoWork 接收对 http://wssm8063:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 18:50:55 TEST_WT32_100Check   W03Y084.1
+2026/04/20 18:57:13 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 19:47:06 TEST_WT32_100Check   W03Y112.16
+2026/04/20 20:11:59 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 20:55:14 TEST_WT32_100Check   W02E001.4
+2026/04/20 21:54:10 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 

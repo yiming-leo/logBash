@@ -1,0 +1,163 @@
+2026/04/20 00:30:49 BG_GetMachineList_DoWork 接收对 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 02:19:38 BG_GetMachineList_DoWork 接收对 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 03:50:26 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 03:50:29 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 03:50:33 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 04:39:32 BG_GetMachineList_DoWork 接收对 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 11:22:39 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 13:18:30 BG_GetMachineList_DoWork 接收对 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 13:35:24 BG_GetMachineList_DoWork 接收对 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 13:38:52 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 13:38:55 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 15:18:54 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 15:27:37 frmMaterialControlFlow2.SetLotTool System.Collections.ListDictionaryInternal   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 RMS.LotTrack.frmMaterialControlFlow2.SetLotTool(DataTable dt3) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\LotControl\frmMaterialControlFlow2.0.cs:行号 1976
+2026/04/20 16:42:53 frmEQHeader.Load     System.Collections.ListDictionaryInternal   在 System.Windows.Forms.Control.MarshaledInvoke(Control caller, Delegate method, Object[] args, Boolean synchronous)
+   在 System.Windows.Forms.Control.BeginInvoke(Delegate method, Object[] args)
+   在 CCWin.SkinControl.SkinTabControl.vR9kMQ2VMPsGUYu5QPN4(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.OnSelecting(TabControlCancelEventArgs e)
+   在 System.Windows.Forms.TabControl.WmSelChange()
+   在 System.Windows.Forms.TabControl.set_SelectedIndex(Int32 value)
+   在 System.Windows.Forms.TabControl.ControlCollection.Remove(Control value)
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 193
+2026/04/20 16:42:53 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 16:43:35 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 17:23:53 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.RefreshDragDropInfo(Point curPos, Cursor& displayCursor)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.Infragistics.Win.ISelectionManager.OnDragMove(MouseMessageInfo& msginfo)
+   在 Infragistics.Win.SelectionStrategyBase.DragMove(MouseMessageInfo msgInfo)
+   在 Infragistics.Win.SelectionStrategySingle.OnMouseMove(ISelectableItem item, MouseMessageInfo& msginfo)
+   在 Infragistics.Win.SelectionStrategySingle.OnMouseMessage(ISelectableItem item, MouseMessageInfo& msginfo)
+   在 Infragistics.Win.ControlUIElementBase.ProcessMouseMoveHelper(Object sender, MouseEventArgs e)
+   在 Infragistics.Win.ControlUIElementBase.ProcessMouseMove(Object sender, MouseEventArgs e)
+   在 Infragistics.Win.Utilities.ProcessEvent(Control control, ProcessEvent eventToProcess, EventArgs e)
+   在 Infragistics.Win.UltraControlBase.OnMouseMove(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseMove(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.RefreshDragDropInfo(Point curPos, Cursor& displayCursor)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.Infragistics.Win.ISelectionManager.OnDragMove(MouseMessageInfo& msginfo)
+   在 Infragistics.Win.SelectionStrategyBase.DragMove(MouseMessageInfo msgInfo)
+   在 Infragistics.Win.SelectionStrategySingle.OnMouseMove(ISelectableItem item, MouseMessageInfo& msginfo)
+   在 Infragistics.Win.SelectionStrategySingle.OnMouseMessage(ISelectableItem item, MouseMessageInfo& msginfo)
+   在 Infragistics.Win.ControlUIElementBase.ProcessMouseMoveHelper(Object sender, MouseEventArgs e)
+   在 Infragistics.Win.ControlUIElementBase.ProcessMouseMove(Object sender, MouseEventArgs e)
+   在 Infragistics.Win.Utilities.ProcessEvent(Control control, ProcessEvent eventToProcess, EventArgs e)
+   在 Infragistics.Win.UltraControlBase.OnMouseMove(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseMove(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 17:23:53 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.Infragistics.Win.ISelectionManager.OnMouseUp(MouseMessageInfo& msginfo)
+   在 Infragistics.Win.SelectionStrategySingle.OnMouseMessage(ISelectableItem item, MouseMessageInfo& msginfo)
+   在 Infragistics.Win.ControlUIElementBase.ProcessMouseUpHelper(Object sender, MouseEventArgs e)
+   在 Infragistics.Win.ControlUIElementBase.ProcessMouseUp(Object sender, MouseEventArgs e)
+   在 Infragistics.Win.Utilities.ProcessEvent(Control control, ProcessEvent eventToProcess, EventArgs e)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnMouseUp(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.Infragistics.Win.ISelectionManager.OnMouseUp(MouseMessageInfo& msginfo)
+   在 Infragistics.Win.SelectionStrategySingle.OnMouseMessage(ISelectableItem item, MouseMessageInfo& msginfo)
+   在 Infragistics.Win.ControlUIElementBase.ProcessMouseUpHelper(Object sender, MouseEventArgs e)
+   在 Infragistics.Win.ControlUIElementBase.ProcessMouseUp(Object sender, MouseEventArgs e)
+   在 Infragistics.Win.Utilities.ProcessEvent(Control control, ProcessEvent eventToProcess, EventArgs e)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnMouseUp(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 20:50:39 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 20:58:26 BG_GetMachineList_DoWork 接收对 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 21:18:15 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 21:18:18 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 21:18:21 BG_GetMachineList_DoWork 没有终结点在侦听可以接受消息的 http://wssm8074:8080/RMS.SERVICE/MACHINEHSMS/。这通常是由于不正确的地址或者 SOAP 操作导致的。如果存在此情况，请参见 InnerException 以了解详细信息。System.Collections.ListDictionaryInternal
+2026/04/20 22:18:37 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 

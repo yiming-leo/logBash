@@ -1,0 +1,539 @@
+2026/04/20 00:20:24 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 00:20:49 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 00:37:19 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 00:37:43 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 00:39:59 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 00:43:38 Application_ThreadException unhandle exception
+ type：ArgumentException
+ message：该字符串未被识别为有效的 DateTime。不能在 StartTime 列中存储 <>。所需类型是 DateTime。
+ position：   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   在 System.Data.DataRow.set_Item(DataColumn column, Object value)
+   在 RMS.FormRepair_FL.button1_Click(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\FlowControl\FormRepair_FL.cs:行号 526
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.ArgumentException: 该字符串未被识别为有效的 DateTime。不能在 StartTime 列中存储 <>。所需类型是 DateTime。 ---> System.FormatException: 该字符串未被识别为有效的 DateTime。
+   在 System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   在 System.Convert.ToDateTime(String value, IFormatProvider provider)
+   在 System.Data.Common.DateTimeStorage.Set(Int32 record, Object value)
+   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   在 System.Data.DataRow.set_Item(DataColumn column, Object value)
+   在 RMS.FormRepair_FL.button1_Click(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\FlowControl\FormRepair_FL.cs:行号 526
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 00:44:02 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 01:04:41 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 01:05:32 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 01:06:24 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 01:16:21 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 01:24:00 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 01:28:00 ElogSheet.UpdateMaterialafterLotEnd The material Leadframe(框架) is not installed!
+2026/04/20 01:34:24 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 02:19:23 Application_ThreadException unhandle exception
+ type：ArgumentException
+ message：该字符串未被识别为有效的 DateTime。不能在 StartTime 列中存储 <>。所需类型是 DateTime。
+ position：   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   在 System.Data.DataRow.set_Item(DataColumn column, Object value)
+   在 RMS.FormRepair_FL.button1_Click(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\FlowControl\FormRepair_FL.cs:行号 526
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.ArgumentException: 该字符串未被识别为有效的 DateTime。不能在 StartTime 列中存储 <>。所需类型是 DateTime。 ---> System.FormatException: 该字符串未被识别为有效的 DateTime。
+   在 System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   在 System.Convert.ToDateTime(String value, IFormatProvider provider)
+   在 System.Data.Common.DateTimeStorage.Set(Int32 record, Object value)
+   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   在 System.Data.DataRow.set_Item(DataColumn column, Object value)
+   在 RMS.FormRepair_FL.button1_Click(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\FlowControl\FormRepair_FL.cs:行号 526
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 02:19:35 Application_ThreadException unhandle exception
+ type：ArgumentException
+ message：要在此字符串中进行分析，必须指定有效信息。
+ position：   在 System.Enum.EnumResult.SetFailure(ParseFailureKind failure, String failureMessageID, Object failureMessageFormatArgument)
+   在 System.Enum.TryParseEnum(Type enumType, String value, Boolean ignoreCase, EnumResult& parseResult)
+   在 System.Enum.Parse(Type enumType, String value, Boolean ignoreCase)
+   在 RMS.frmMain.OEELabel_Click(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\frmMain.cs:行号 1045
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.Label.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.ArgumentException: 要在此字符串中进行分析，必须指定有效信息。
+   在 System.Enum.EnumResult.SetFailure(ParseFailureKind failure, String failureMessageID, Object failureMessageFormatArgument)
+   在 System.Enum.TryParseEnum(Type enumType, String value, Boolean ignoreCase, EnumResult& parseResult)
+   在 System.Enum.Parse(Type enumType, String value, Boolean ignoreCase)
+   在 RMS.frmMain.OEELabel_Click(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\frmMain.cs:行号 1045
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.Label.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 04:42:31 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 04:46:28 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 04:49:27 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 04:51:02 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:14:54 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:17:44 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:19:48 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:21:31 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:21:41 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:23:10 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:28:06 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:30:47 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:34:26 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:36:19 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:36:37 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:41:57 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:42:02 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:42:31 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:44:48 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:47:25 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:48:49 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:49:16 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:50:00 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:50:03 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:54:17 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:56:51 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 05:57:42 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 06:00:23 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:04:22 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 06:05:59 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:06:15 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:07:55 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:09:59 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:13:09 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:14:10 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:15:03 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:16:59 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:18:44 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:21:14 ElogSheet.UpdateMaterialafterLotEnd The material Leadframe(框架) is not installed!
+2026/04/20 06:21:19 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:21:43 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:23:43 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:24:01 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:24:08 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:24:14 frmEQHeader.Load     System.Collections.ListDictionaryInternal   在 System.Windows.Forms.Control.MarshaledInvoke(Control caller, Delegate method, Object[] args, Boolean synchronous)
+   在 System.Windows.Forms.Control.BeginInvoke(Delegate method, Object[] args)
+   在 CCWin.SkinControl.SkinTabControl.vR9kMQ2VMPsGUYu5QPN4(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.OnSelecting(TabControlCancelEventArgs e)
+   在 System.Windows.Forms.TabControl.WmSelChange()
+   在 System.Windows.Forms.TabControl.set_SelectedIndex(Int32 value)
+   在 System.Windows.Forms.TabControl.ControlCollection.Remove(Control value)
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 193
+2026/04/20 06:24:14 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 06:25:56 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:27:00 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:31:31 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:35:09 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:35:16 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:35:42 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 06:37:38 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:37:45 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:38:04 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:38:28 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:40:08 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:40:40 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:41:13 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:42:34 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:46:26 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:48:08 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:51:52 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 06:51:53 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:06:03 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:10:17 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.ItemFromPoint(Point point)
+   在 Infragistics.Win.UltraWinExplorerBar.UltraExplorerBar.OnDoubleClick(EventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 07:28:59 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:30:22 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:30:40 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:32:35 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:36:47 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:37:25 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:37:57 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:38:20 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:38:32 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:38:37 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:38:43 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:40:38 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:42:04 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:43:20 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:46:28 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:47:02 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:47:11 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:47:28 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:48:19 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:51:56 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:52:38 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:53:43 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:54:33 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:54:40 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:55:53 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:57:50 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 07:58:36 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 08:02:44 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 08:03:52 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 08:07:46 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 08:09:09 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 08:09:35 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 08:10:49 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 08:11:47 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 08:12:04 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 08:13:26 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 08:30:07 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 10:23:11 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 10:32:25 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 10:35:55 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 10:37:15 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 10:53:24 BG_GetMachineList_DoWork 基础连接已经关闭: 服务器关闭了本应保持活动状态的连接。System.Collections.ListDictionaryInternal
+2026/04/20 10:56:37 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 10:58:57 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 11:08:06 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 11:12:54 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 11:20:31 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 12:30:52 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 12:32:18 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 12:33:55 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:34:04 WB_Form2.ShowValues  索引超出范围。必须为非负值并小于集合大小。
+参数名: index   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 RMS.WB_Form2.subloading(DataRow dr, Dictionary`2& Groups, Boolean isReload) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMSCommon\FlowControlSubForm\WB_Form2.cs:行号 4254
+2026/04/20 12:35:06 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 12:53:42 InputTextBox.TextBox1_MouseUp System.Collections.ListDictionaryInternal   在 PROMISCommon.InputTextBox.TextBox1_MouseUp(Object sender, MouseEventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\PROMISCommon\InputTextBox.cs:行号 54
+2026/04/20 12:55:41 ElogSheet.UpdateMaterialafterLotEnd The material Leadframe(框架) is not installed!
+2026/04/20 12:58:45 frmEQHeader.Load     System.Collections.ListDictionaryInternal   在 System.Windows.Forms.Control.MarshaledInvoke(Control caller, Delegate method, Object[] args, Boolean synchronous)
+   在 System.Windows.Forms.Control.BeginInvoke(Delegate method, Object[] args)
+   在 CCWin.SkinControl.SkinTabControl.vR9kMQ2VMPsGUYu5QPN4(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.OnSelecting(TabControlCancelEventArgs e)
+   在 System.Windows.Forms.TabControl.WmSelChange()
+   在 System.Windows.Forms.TabControl.set_SelectedIndex(Int32 value)
+   在 System.Windows.Forms.TabControl.ControlCollection.Remove(Control value)
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 193
+2026/04/20 12:58:45 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 17:23:28 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 17:26:56 Application_ThreadException unhandle exception
+ type：ArgumentException
+ message：该字符串未被识别为有效的 DateTime。不能在 StartTime 列中存储 <>。所需类型是 DateTime。
+ position：   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   在 System.Data.DataRow.set_Item(DataColumn column, Object value)
+   在 RMS.FormRepair_FL.button1_Click(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\FlowControl\FormRepair_FL.cs:行号 526
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.ArgumentException: 该字符串未被识别为有效的 DateTime。不能在 StartTime 列中存储 <>。所需类型是 DateTime。 ---> System.FormatException: 该字符串未被识别为有效的 DateTime。
+   在 System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   在 System.Convert.ToDateTime(String value, IFormatProvider provider)
+   在 System.Data.Common.DateTimeStorage.Set(Int32 record, Object value)
+   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 System.Data.DataColumn.set_Item(Int32 record, Object value)
+   在 System.Data.DataRow.set_Item(DataColumn column, Object value)
+   在 RMS.FormRepair_FL.button1_Click(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\FlowControl\FormRepair_FL.cs:行号 526
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 18:29:07 ElogSheet.UpdateMaterialafterLotEnd The material Leadframe(框架) is not installed!
+2026/04/20 19:12:32 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 20:37:04 frmEQHeader.Load     System.Collections.ListDictionaryInternal   在 System.Windows.Forms.Control.MarshaledInvoke(Control caller, Delegate method, Object[] args, Boolean synchronous)
+   在 System.Windows.Forms.Control.BeginInvoke(Delegate method, Object[] args)
+   在 CCWin.SkinControl.SkinTabControl.vR9kMQ2VMPsGUYu5QPN4(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.OnSelecting(TabControlCancelEventArgs e)
+   在 System.Windows.Forms.TabControl.WmSelChange()
+   在 System.Windows.Forms.TabControl.set_SelectedIndex(Int32 value)
+   在 System.Windows.Forms.TabControl.ControlCollection.Remove(Control value)
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 193
+2026/04/20 20:37:04 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 20:37:15 frmEQHeader.Load     System.Collections.ListDictionaryInternal   在 System.Windows.Forms.Control.MarshaledInvoke(Control caller, Delegate method, Object[] args, Boolean synchronous)
+   在 System.Windows.Forms.Control.BeginInvoke(Delegate method, Object[] args)
+   在 CCWin.SkinControl.SkinTabControl.vR9kMQ2VMPsGUYu5QPN4(Object , Object )
+   在 CCWin.SkinControl.SkinTabControl.OnSelecting(TabControlCancelEventArgs e)
+   在 System.Windows.Forms.TabControl.WmSelChange()
+   在 System.Windows.Forms.TabControl.set_SelectedIndex(Int32 value)
+   在 System.Windows.Forms.TabControl.ControlCollection.Remove(Control value)
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 193
+2026/04/20 20:37:15 Application_ThreadException unhandle exception
+ type：NullReferenceException
+ message：未将对象引用设置到对象的实例。
+ position：   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ ErrorString:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 RMS.frmEQHeader.LoadContent() 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 468
+   在 RMS.frmEQHeader.timer4_Tick(Object sender, EventArgs e) 位置 E:\edition_control\simconix\EAP\CLIENT\20260415(1)_rao\RMS1.0\RMS\System\EQStatus\frmEQHeader.cs:行号 3412
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+ Sender : System.Threading.Thread
+ 
+2026/04/20 21:08:43 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 21:59:42 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:00:43 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:07:18 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:17:25 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:18:50 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:22:52 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:24:06 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:30:44 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:34:42 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:36:19 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:36:58 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:41:39 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:44:31 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:44:34 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:44:59 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:46:01 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:47:46 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:49:41 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:49:55 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:54:46 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:57:31 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 22:58:14 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:00:21 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:03:35 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:07:36 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:22:53 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:27:48 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:32:24 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:33:46 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:35:41 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:36:15 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:36:27 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:36:54 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:43:24 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:48:45 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:50:19 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:50:33 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:50:40 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:51:54 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:54:10 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:55:42 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
+2026/04/20 23:57:23 BG_GetMachineList_DoWork 接收对 http://wssm8065:8080/RMS.SERVICE/MACHINEHSMS/ 的 HTTP 响应时发生错误。这可能是由于服务终结点绑定未使用 HTTP 协议造成的。这还可能是由于服务器中止了 HTTP 请求上下文(可能由于服务关闭)所致。有关详细信息，请参见服务器日志。System.Collections.ListDictionaryInternal
