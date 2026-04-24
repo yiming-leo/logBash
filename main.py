@@ -2,6 +2,8 @@ import re
 import os
 from openpyxl import load_workbook, Workbook
 from openpyxl.styles import PatternFill, Border, Side
+from datetime import datetime
+
 # 客户端LOG整理
 # ---------- 服务器与电脑编号映射表 ----------
 SERVER_TO_PC = {
@@ -40,6 +42,18 @@ SPECIAL_PREFIXES = [
 
 # 截取标记
 CUT_MARKER = "System.Collections.ListDictionaryInternal"
+
+
+# ---------- 辅助函数：生成带日期的文件名 ----------
+def generate_excel_filename():
+    """
+    生成带日期的Excel文件名
+    格式：客户端EXC_LOG_YYYYMMDD-LYM.xlsx
+    例如：客户端EXC_LOG_20260424-LYM.xlsx
+    """
+    current_date = datetime.now().strftime("%Y%m%d")
+    filename = f"客户端EXC_LOG_{current_date}-LYM.xlsx"
+    return filename
 
 
 # ---------- 第一步：读取日志文件并按时间戳分割 ----------
@@ -163,12 +177,20 @@ def split_at_first_chinese(text):
 # ---------- 新增功能：从文件名提取服务器编号 ----------
 def extract_server_number(file_path):
     """
-    从文件路径中提取文件名，并截取第一个"-"之前的部分作为服务器编号。
-    例如：文件名为 "8076-EXCLOG.13"，返回 "8076"
+    从文件路径中提取文件名，并提取数字部分作为服务器编号。
+    例如：文件名为 "8076-EXCLOG.13" 返回 "8076"
+         文件名为 "8067.23" 返回 "8067"
+         文件名为 "8075" 返回 "8075"
     """
     filename = os.path.basename(file_path)  # 获取文件名（不含路径）
-    server_num = filename.split('-')[0]  # 按"-"分割，取第一部分
-    return server_num
+    # 去掉扩展名
+    name_without_ext = os.path.splitext(filename)[0]
+    # 提取开头的数字部分（服务器编号）
+    match = re.match(r'^(\d+)', name_without_ext)
+    if match:
+        return match.group(1)
+    # 如果没有找到数字，返回原文件名
+    return name_without_ext
 
 
 # ---------- 新增功能：根据服务器编号获取电脑编号 ----------
@@ -257,7 +279,10 @@ def process_single_log_file(log_file_path, known_keys, file_encoding):
     # 提取服务器编号
     server_num = extract_server_number(log_file_path)
     pc_num = get_pc_number(server_num)
-    print(f"  服务器编号: {server_num}, 电脑编号: {pc_num}")
+    if pc_num:
+        print(f"  服务器编号: {server_num}, 电脑编号: {pc_num}")
+    else:
+        print(f"  服务器编号: {server_num}, 电脑编号: (未找到映射)")
 
     # 读取日志
     try:
@@ -292,7 +317,7 @@ def process_single_log_file(log_file_path, known_keys, file_encoding):
 # ---------- 新增功能：扫描文件夹并处理所有日志文件 ----------
 def process_folder(folder_path, excel_file_path, file_encoding='utf-8'):
     """
-    扫描文件夹内的所有文件，处理符合格式的日志文件并汇总到Excel。
+    扫描文件夹内的所有文件，处理所有文件（不再限制文件名必须包含"-"）。
     """
     # 获取文件夹内所有文件
     all_files = []
@@ -312,11 +337,8 @@ def process_folder(folder_path, excel_file_path, file_encoding='utf-8'):
     gray_toggle = False  # 用于交替切换灰色背景
 
     for file_path in all_files:
-        # 只处理文件名包含 "-" 的文件（根据你的日志文件命名规律）
+        # 处理所有文件，不再限制文件名必须包含"-"
         filename = os.path.basename(file_path)
-        if '-' not in filename:
-            print(f"跳过非日志文件: {filename}")
-            continue
 
         # 处理单个文件
         result = process_single_log_file(file_path, known_keys, file_encoding)
@@ -341,10 +363,13 @@ if __name__ == "__main__":
     # 打印当前工作目录，便于调试路径问题
     print("当前工作目录:", os.getcwd())
 
-    FOLDER_PATH = ""
-    EXCEL_FILE_PATH = "客户端Exc_Log 202604014-AB.xlsx"
+    # 生成带日期的Excel文件名
+    EXCEL_FILE_PATH = generate_excel_filename()
 
+    FOLDER_PATH = ""
     FILE_ENCODING = 'utf-8'
+
+    print(f"\n输出文件名将自动生成为: {EXCEL_FILE_PATH}")
 
     print("\n请选择运行模式:")
     print("1. 处理单个文件")
@@ -361,6 +386,7 @@ if __name__ == "__main__":
         if result:
             append_to_excel(EXCEL_FILE_PATH, result['rows'], result['server_num'], result['pc_num'], apply_gray=False)
             print(f"\n处理完成！共写入 {len(result['rows'])} 行数据")
+            print(f"输出文件: {EXCEL_FILE_PATH}")
 
     elif mode == "2":
         FOLDER_PATH = input("请输入文件夹路径: ").strip()
@@ -369,6 +395,7 @@ if __name__ == "__main__":
             exit(1)
 
         process_folder(FOLDER_PATH, EXCEL_FILE_PATH, FILE_ENCODING)
+        print(f"\n输出文件: {EXCEL_FILE_PATH}")
 
     else:
         print("无效的选择，程序退出")

@@ -1,10 +1,13 @@
 import re
 import os
 import io
+import sys
+from datetime import datetime
 from openpyxl import load_workbook, Workbook
 from openpyxl.drawing.image import Image as XLImage
 from openpyxl.styles import Font, Alignment
 from PIL import Image, ImageDraw, ImageFont
+
 # 服务端LOG整理
 # ---------- 过滤配置 ----------
 FILTER_TEXTS = ["SendSeparate         System.Byte[]"]
@@ -69,7 +72,9 @@ LABEL_RULES = [
 
 # ---------- 其他参数 ----------
 ENCODING = 'utf-8'
-DEFAULT_EXCEL_FILE = "服务器Exc_Log 202604014-AB.xlsx"
+# 生成带日期的Excel文件名：服务器EXC_LOG_YYYYMMDD-LYM.xlsx
+current_date = datetime.now().strftime("%Y%m%d")
+DEFAULT_EXCEL_FILE = f"服务器EXC_LOG_{current_date}-LYM.xlsx"
 
 IMAGE_WIDTH = 1600
 FONT_SIZE = 14
@@ -80,11 +85,11 @@ TEXT_PADDING = 10
 def get_chinese_font(size):
     """尝试获取支持中文的字体，返回 ImageFont 对象"""
     font_names = [
-        "msyh.ttc",      # 微软雅黑
-        "simhei.ttf",    # 黑体
-        "simsun.ttc",    # 宋体
+        "msyh.ttc",  # 微软雅黑
+        "simhei.ttf",  # 黑体
+        "simsun.ttc",  # 宋体
         "DengXian.ttf",  # 等线
-        "cour.ttf",      # Courier New（英文等宽）
+        "cour.ttf",  # Courier New（英文等宽）
         "consolas.ttf",  # Consolas（英文等宽）
     ]
     for name in font_names:
@@ -135,8 +140,15 @@ def deduplicate(logs):
     return unique
 
 
-def get_server_num(file_path):
-    return os.path.basename(file_path).split('-')[0]
+def get_sheet_name(file_path):
+    """从文件路径获取工作表名称（文件名去掉扩展名）"""
+    base_name = os.path.basename(file_path)
+    # 去掉扩展名
+    sheet_name = os.path.splitext(base_name)[0]
+    # Excel工作表名称不能超过31个字符
+    if len(sheet_name) > 31:
+        sheet_name = sheet_name[:31]
+    return sheet_name
 
 
 def get_log_label(log_text):
@@ -198,7 +210,7 @@ def text_to_image(text, max_width=IMAGE_WIDTH):
     return img
 
 
-def write_to_excel(file_path, logs_by_server):
+def write_to_excel(file_path, logs_by_sheet):
     if os.path.exists(file_path):
         try:
             wb = load_workbook(file_path)
@@ -214,8 +226,13 @@ def write_to_excel(file_path, logs_by_server):
     label_font = Font(name='等线', size=11)
     label_alignment = Alignment(horizontal='center', vertical='center')
 
-    for server, logs in logs_by_server.items():
-        ws = wb[server] if server in wb.sheetnames else wb.create_sheet(server)
+    for sheet_name, logs in logs_by_sheet.items():
+        # 确保工作表名有效
+        valid_sheet_name = re.sub(r'[\\/*?:\[\]]', '', sheet_name)
+        if valid_sheet_name != sheet_name:
+            print(f"工作表名 '{sheet_name}' 包含非法字符，已重命名为 '{valid_sheet_name}'")
+
+        ws = wb[valid_sheet_name] if valid_sheet_name in wb.sheetnames else wb.create_sheet(valid_sheet_name)
         start = sum(1 for _ in ws.iter_rows(min_col=1, max_col=1, values_only=True) if _[0]) + 1
         for i, log in enumerate(logs):
             row = start + i
@@ -245,15 +262,15 @@ def write_to_excel(file_path, logs_by_server):
 
 
 def process_files(paths):
-    logs_by_server = {}
+    logs_by_sheet = {}
     for path in paths:
         print(f"处理: {os.path.basename(path)}")
-        server = get_server_num(path)
+        sheet_name = get_sheet_name(path)
         logs = read_logs(path)
-        logs_by_server.setdefault(server, []).extend(logs)
+        logs_by_sheet.setdefault(sheet_name, []).extend(logs)
 
-    for server in logs_by_server:
-        logs = logs_by_server[server]
+    for sheet_name in logs_by_sheet:
+        logs = logs_by_sheet[sheet_name]
 
         filtered_logs = []
         for log in logs:
@@ -285,13 +302,17 @@ def process_files(paths):
 
         before = len(logs)
         logs = deduplicate(logs)
-        logs_by_server[server] = logs
-        print(f"服务器 {server}: {before} -> {len(logs)} 条")
+        logs_by_sheet[sheet_name] = logs
+        print(f"工作表 {sheet_name}: {before} -> {len(logs)} 条")
 
-    return logs_by_server
+    return logs_by_sheet
 
 
 if __name__ == "__main__":
+    # 获取程序所在的目录
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    out_file = os.path.join(script_dir, DEFAULT_EXCEL_FILE)
+
     print("1. 单文件  2. 文件夹")
     choice = input("选择: ").strip()
 
@@ -300,22 +321,23 @@ if __name__ == "__main__":
         if not os.path.exists(path):
             print("文件不存在！")
             exit(1)
-        base_dir = os.path.dirname(path)
-        parent_dir = os.path.dirname(base_dir)
-        out_file = os.path.join(parent_dir, DEFAULT_EXCEL_FILE)
-        logs_by_server = process_files([path])
+        logs_by_sheet = process_files([path])
     elif choice == '2':
         folder = input("文件夹路径: ").strip()
         if not os.path.exists(folder):
             print("文件夹不存在！")
             exit(1)
-        parent_dir = os.path.dirname(folder)
-        out_file = os.path.join(parent_dir, DEFAULT_EXCEL_FILE)
-        files = [os.path.join(r, f) for r, _, fs in os.walk(folder) for f in fs if '-' in f]
-        logs_by_server = process_files(files)
+        files = [os.path.join(r, f) for r, _, fs in os.walk(folder) for f in fs]
+        if not files:
+            print("没有找到任何文件！")
+            exit(1)
+        logs_by_sheet = process_files(files)
     else:
-        exit()
+        print("无效选择！")
+        exit(1)
 
-    os.makedirs(os.path.dirname(out_file), exist_ok=True)
-    write_to_excel(out_file, logs_by_server)
-    print(f"完成！总计 {sum(len(v) for v in logs_by_server.values())} 条不重复日志")
+    # 确保输出目录存在（程序所在目录）
+    os.makedirs(script_dir, exist_ok=True)
+    write_to_excel(out_file, logs_by_sheet)
+    print(f"\n完成！总计 {sum(len(v) for v in logs_by_sheet.values())} 条不重复日志")
+    print(f"Excel文件已保存到: {out_file}")
